@@ -1,0 +1,476 @@
+{
+  "info": {
+    "name": "ks-localization-service API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "getUserLanguagePreference",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//userlanguagepreferences/:userLanguagePreferenceId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "userlanguagepreferences",
+            ":userLanguagePreferenceId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createUserLanguagePreference",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": \"ID\",\n  \"lang\": \"String\",\n  \"source\": \"Enum\",\n  \"lastChangedAt\": \"Date\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//userlanguagepreferences",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "userlanguagepreferences"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateUserLanguagePreference",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"lang\": \"String\",\n  \"source\": \"Enum\",\n  \"lastChangedAt\": \"Date\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//userlanguagepreferences/:userLanguagePreferenceId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "userlanguagepreferences",
+            ":userLanguagePreferenceId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteUserLanguagePreference",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//userlanguagepreferences/:userLanguagePreferenceId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "userlanguagepreferences",
+            ":userLanguagePreferenceId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listUserLanguagePreferences",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//userlanguagepreferences",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "userlanguagepreferences"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getActiveLanguage",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//activelanguages/:activeLanguageId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "activelanguages",
+            ":activeLanguageId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createActiveLanguage",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"lang\": \"String\",\n  \"displayLabel\": \"String\",\n  \"isDefault\": \"Boolean\",\n  \"enabled\": \"Boolean\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//activelanguages",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "activelanguages"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateActiveLanguage",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"displayLabel\": \"String\",\n  \"isDefault\": \"Boolean\",\n  \"enabled\": \"Boolean\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//activelanguages/:activeLanguageId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "activelanguages",
+            ":activeLanguageId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteActiveLanguage",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//activelanguages/:activeLanguageId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "activelanguages",
+            ":activeLanguageId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listActiveLanguages",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//activelanguages",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "activelanguages"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getLocalizationComplianceAudit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//localizationcomplianceaudits/:localizationComplianceAuditId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "localizationcomplianceaudits",
+            ":localizationComplianceAuditId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createLocalizationComplianceAudit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"checkDate\": \"Date\",\n  \"status\": \"Enum\",\n  \"missingKeys\": \"String\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//localizationcomplianceaudits",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "localizationcomplianceaudits"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateLocalizationComplianceAudit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"Enum\",\n  \"missingKeys\": \"String\",\n  \"note\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//localizationcomplianceaudits/:localizationComplianceAuditId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "localizationcomplianceaudits",
+            ":localizationComplianceAuditId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteLocalizationComplianceAudit",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//localizationcomplianceaudits/:localizationComplianceAuditId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "localizationcomplianceaudits",
+            ":localizationComplianceAuditId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listLocalizationComplianceAudits",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//localizationcomplianceaudits",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "localizationcomplianceaudits"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
